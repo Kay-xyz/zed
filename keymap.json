@@ -1,0 +1,133 @@
+[
+    {
+        "context": "Workspace",
+        "bindings": {
+            "space q": "workspace::CloseWindow",
+            "space e": "project_panel::Toggle",
+            "space r": ["projects::OpenRecent", { "create_new_window": false }],
+            "space space": "file_finder::Toggle",
+            "space i": "agent::Toggle",
+            "space w": "workspace::Save",
+            "space g": "git_panel::Toggle",
+            "ctrl-\\": "terminal_panel::Toggle",
+            "z f": "outline_panel::Toggle",
+            "ctrl-h": "workspace::ActivatePaneLeft",
+            "ctrl-l": "workspace::ActivatePaneRight",
+            // "ctrl-k": "workspace::ActivatePaneUp",
+            // "ctrl-j": "workspace::ActivatePaneDown",
+            "ctrl-a": "editor::SelectAll",
+            "shift-escape":null,
+        }
+    },
+
+    {
+        "context": "Editor && !menu",
+        "bindings": {
+            "ctrl-c": "editor::Copy",
+            "ctrl-v": "editor::Paste",
+            "ctrl-z": "editor::Undo",
+            "ctrl-a": "editor::SelectAll",
+            "ctrl-\\": "terminal_panel::Toggle",
+            "shift-escape":null,
+        }
+    },
+
+    {
+        "context": "Editor && vim_mode==normal",
+        "bindings": {
+            "space q": "workspace::CloseWindow",
+            "q": "pane::CloseActiveItem",
+            "m": "editor::Hover",
+            "ctrl-h": "workspace::ActivatePaneLeft",
+            "ctrl-l": "workspace::ActivatePaneRight",
+            "shift-j": "vim::ScrollDown",
+            "shift-k": "vim::ScrollUp",
+            "g h": "vim::FirstNonWhitespace",
+            "g l": "vim::EndOfLine",
+            "shift-l": "pane::ActivateNextItem",
+            "shift-h": "pane::ActivatePreviousItem",
+            "s": "vim::HelixJumpToWord",
+            "U": "editor::Redo",
+            "z f": "outline_panel::Toggle",
+            "g u": "editor::ConvertToUpperCase",
+            // "x": "vim::SelectNext"
+        }
+    },
+
+    {
+        "context": "Editor && vim_mode==visual",
+        "bindings": {
+          "g h": "vim::FirstNonWhitespace",
+          "g l": "vim::EndOfLine",
+        }
+    },
+
+    {
+        "context": "ProjectPanel && not_editing",
+        "use_key_equivalents": true,
+        "bindings": {
+            "q": "project_panel::Toggle",
+            "r": "project_panel::Rename",
+            "a": "project_panel::NewFile",
+            "o": "project_panel::NewFile",
+            // "u": "projecepanel::Undo",
+            // "U": "project_panel::Redo",
+            "y": "project_panel::Copy",
+            "p": "project_panel::Paste",
+            "d": ["project_panel::Delete", { "skip_prompt": false }],
+            "u": "project_panel::Undo",
+            "U": "project_panel::Redo",
+            "escape": "project_panel::Toggle",
+            "c": "workspace::CopyRelativePath",
+            "C": "workspace::CopyPath"
+        }
+    },
+
+    {
+      "context": "OutlinePanel && not_editing",
+      "use_key_equivalents": true,
+      "bindings": {
+        "escape": "outline_panel::Toggle",
+      },
+    },
+
+    {
+      "context": "Terminal",
+      "use_key_equivalents": true,
+      "bindings": {
+        // "escape": "terminal_panel::Toggle",
+        "ctrl-l":null,
+      },
+    },
+
+    {
+      "context": "GitPanel",
+      "use_key_equivalents": true,
+      "bindings": {
+        "escape": "git_panel::Toggle",
+      },
+    },
+
+    {
+      "context": "OutlinePanel && not_editing",
+      "use_key_equivalents": true,
+      "bindings": {
+        "escape": "outline_panel::Toggle",
+      },
+    },
+
+    {
+        "context": "Terminal || BufferSearchBar || ProjectSearchBar || FileFinder || (Editor && vim_mode==insert)||inlineassistant || (ProjectPanel && editing) || (OutlinePanel && editing) || InlineAssistant",
+        "bindings": {
+            //fix space bug
+            "space q":null,
+            "space space": null,
+            "space e": null,
+            "space r": null,
+            "space i": null,
+            "space w": null,
+            "space g": null,
+            "z f": null,
+        }
+    }
+]
