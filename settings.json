@@ -2,7 +2,7 @@
   "show_completion_documentation": false,
   "show_completions_on_input": true,
   "cursor_animation": {
-
+    "enabled": false
   },
   "sticky_scroll": {
     "enabled": false
@@ -36,6 +36,7 @@
   "agent_servers": {
     "pi-acp": {
       "default_config_options": {
+        "thought_level": "high",
         "model": "deepseek/deepseek-flash"
       },
       "type": "registry"
@@ -45,22 +46,22 @@
 
   },
   "toolbar": {
-    "breadcrumbs": true,
+    "breadcrumbs": false,
     "quick_actions": false
   },
   "inline_code_actions": true,
   "tab_bar": {
-    "show": true,
+    "show": false,
     "show_pinned_tabs_in_separate_row": false,
     "show_tab_bar_buttons": false,
     "show_nav_history_buttons": false
   },
   "title_bar": {
+    "show": "always",
     "open_menus_on_hover": false,
     "show_menus": false,
     "show_project_items": false,
     "show_branch_status_icon": false,
-    "show": "hide_in_full_screen",
     "show_user_menu": false,
     "show_sign_in": true,
     "show_branch_name": true
@@ -122,13 +123,13 @@
     "hide_hidden": false,
     "auto_reveal_entries": true,
     "sticky_scroll": true,
-    "default_width": 650.0,
+    "default_width": 500.0,
     "button": true,
     "auto_fold_dirs": false,
     "folder_indicator": "chevron",
     "hide_root": false,
     "diagnostic_badges": false,
-    "dock": "right"
+    "dock": "left"
   },
   "outline_panel": {
     "default_width": 650.0,
@@ -212,7 +213,11 @@
       "preferred_line_length": 100
     }
   },
-  "theme": "Tomorrow Night Out Min",
+  "theme": {
+    "mode": "dark",
+    "light": "Light",
+    "dark": "Tomorrow Night Out Min"
+  },
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
@@ -223,7 +228,7 @@
   },
   "vim_mode": true,
   "icon_theme": {
-    "mode": "dark",
+    "mode": "light",
     "light": "Zed (Default)",
     "dark": "Zed (Default)"
   },
@@ -251,6 +256,9 @@
   },
 
   "Tomorrow Night Out Min": {
+  //文件树背景颜色
+  "panel.background": "#3b3b3b",
+
   "title_bar.background": "#3b3b3b",
   "border.variant": "#3b3b3b",
   "editor.gutter.background": "#3b3b3b",//行号槽
@@ -267,7 +275,29 @@
   "scrollbar.track.border": "#3b3b3b",
   "scrollbar.thumb.background": "#494949",
   "scrollbar.thumb.hover_background": "#ffffff66",
-  "scrollbar.thumb.active_background": "#ffffff99"
+  "scrollbar.thumb.active_background": "#ffffff99",
+
+  //字体颜色
+  "syntax": {
+    "function": {
+      "color": "#add4f9",
+    },
+    "boolean": {
+      "color": "#f9e2af",
+    },
+    "constant.builtin": {
+      "color": "#f9e2af",
+    },
+    "tag": {
+      "color": "#f9e2af",
+    },
+    "number": {
+      "color": "#f9e2af",
+    },
+    "punctuation.list_marker": {
+      "color": "#f9e2af",
+    }
+  }
 
   },
 

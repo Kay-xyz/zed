@@ -49,7 +49,7 @@
             "s": "vim::HelixJumpToWord",
             "U": "editor::Redo",
             "z f": "outline_panel::Toggle",
-            "g u": "editor::ConvertToUpperCase",
+            "ctrl-u": "editor::ConvertToUpperCase",
             // "x": "vim::SelectNext"
         }
     },
