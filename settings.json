@@ -1,4 +1,6 @@
 {
+  "show_wrap_guides": true,
+  "reveal_if_open": false,
   "vertical_scroll_margin": 5.0,
   "current_line_highlight": "none",
   "show_completion_documentation": false,
@@ -13,6 +15,7 @@
     "save_breakpoints": true
   },
   "inlay_hints": {
+    "show_parameter_hints": true,
     "show_value_hints": true
   },
   "auto_indent_on_paste": true,
@@ -48,7 +51,7 @@
 
   },
   "toolbar": {
-    "breadcrumbs": false,
+    "breadcrumbs": true,
     "quick_actions": false
   },
   "inline_code_actions": true,
@@ -71,7 +74,9 @@
   "gutter": {
     "breakpoints": true,
     "folds": false,
-    "git_gutter_width": "default",
+    "git_gutter_width": {
+      "custom": 2.0
+    },
     "min_line_number_digits": 0,
     "line_numbers": false
   },
@@ -121,19 +126,24 @@
   },
   "diff_view_style": "split",
   "project_panel": {
+    "sticky_scroll": false,
+    "scrollbar": {
+      "horizontal_scroll": true
+    },
+    "bold_folder_labels": false,
+    "auto_fold_dirs": false,
     "starts_open": false,
     "hide_hidden": false,
     "auto_reveal_entries": true,
-    "sticky_scroll": true,
     "default_width": 500.0,
     "button": true,
-    "auto_fold_dirs": false,
     "folder_indicator": "chevron",
     "hide_root": false,
     "diagnostic_badges": false,
     "dock": "left"
   },
   "outline_panel": {
+    "auto_reveal_entries": true,
     "default_width": 650.0,
     "button": true,
     "auto_fold_dirs": true,
@@ -188,7 +198,7 @@
   "terminal": {
     "flexible": true,
     "toolbar": {
-      "breadcrumbs": false
+
     },
     "button": true,
     "dock": "right"
@@ -217,8 +227,8 @@
   },
   "theme": {
     "mode": "dark",
-    "light": "Light",
-    "dark": "Tomorrow Night Out Min"
+    "light": "Catppuccin Latte (Blur) [Heavy]",
+    "dark": "Catppuccin Frappé (Blur) [Heavy]"
   },
   "telemetry": {
     "diagnostics": false,
@@ -239,66 +249,15 @@
   "buffer_font_size": 26.0,
 
   "theme_overrides": {
-
-  "Tomorrow Night Out Min": {
-    "background": "#1e1e1e",
-    "editor.background": "#1e1e1e",
-    "terminal.background": "#1e1e1e",
-    "panel.background": "#1e1e1e",//文件树背景颜色
-    "element.selected": "#3b3b3b",//文件树高亮
-    "border": "#1e1e1e",
-    "toolbar.background": "#1e1e1e",
-
-    "title_bar.background": "#1e1e1e",
-    "border.variant": "#1e1e1e",
-    "editor.gutter.background": "#1e1e1e",//行号槽
-    "panel.focused_border": "#ffffff",
-    "pane_group.border": "#ffffff50",//分屏分界线
-
-    //bufferline
-    "tab_bar.background": "#1e1e1e",
-    "tab.inactive_background": "#1e1e1e",
-    "tab.active_background": "#494949",
-
-    //滚动条
-    "scrollbar.track.background": "#1e1e1e",
-    "scrollbar.track.border": "#1e1e1e",
-    "scrollbar.thumb.background": "#494949",
-    "scrollbar.thumb.hover_background": "#ffffff66",
-    "scrollbar.thumb.active_background": "#ffffff99",
-
-    //光标
-    "players": [
-      {
-        "cursor": "#dddddd",
-        "selection": "#555555"
-      }
-    ],
-
-  //字体颜色
-  "syntax": {
-    "function": {
-      "color": "#add4f9",
-    },
-    "boolean": {
-      "color": "#f9e2af",
-    },
-    "constant.builtin": {
-      "color": "#f9e2af",
-    },
-    "tag": {
-      "color": "#f9e2af",
-    },
-    "number": {
-      "color": "#f9e2af",
-    },
-    "punctuation.list_marker": {
-      "color": "#f9e2af",
-    }
-  }
-
+  "Catppuccin Frappé (Blur) [Light]": {
+    "element.selected": "#62688080",//文件树当前文件高亮
+    "element.hover": "#62688080",//文件树鼠标移上去高亮
   },
 
+  "Catppuccin Frappé (Blur) [Heavy]": {
+    "element.selected": "#62688080",//文件树当前文件高亮
+    "element.hover": "#62688080",//文件树鼠标移上去高亮
+  },
 
   }
 

@@ -57,6 +57,8 @@
     {
         "context": "Editor && vim_mode==visual",
         "bindings": {
+          "shift-j": "vim::ScrollDown",
+          "shift-k": "vim::ScrollUp",
           "g h": "vim::FirstNonWhitespace",
           "g l": "vim::EndOfLine",
         }
